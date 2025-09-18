@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Liste à lire</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="widget" role="region" aria-labelledby="tbrHeading">
+    <h1 id="tbrHeading">Liste à lire</h1>
+
+    <label for="bookTitle">Titre du livre</label>
+    <input 
+      type="text" 
+      id="bookTitle" 
+      placeholder="ex. Homme invisible" 
+      aria-label="Saisissez le titre du livre à ajouter à votre liste à lire"
+    />
+
+    <div class="button-group" role="group" aria-label="Contrôles de la liste à lire">
+      <button onclick="addToTBR()" aria-label="Ajouter le livre à la liste à lire">Ajouter</button>
+      <button onclick="toggleEdit()" aria-label="Activer le mode édition pour la liste à lire">Mode édition</button>
+      <button onclick="clearInput()" aria-label="Effacer le champ du titre du livre">Effacer</button>
+    </div>
+
+    <div 
+      class="tbr-list" 
+      id="tbrList" 
+      role="list" 
+      aria-label="Liste des livres à lire"
+    ></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
